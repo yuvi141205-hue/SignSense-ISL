@@ -1,0 +1,10 @@
+{
+  "name": "Remix SignSense ISL",
+  "description": "AI-powered sign language and hand gesture detection prototype featuring real-time 21-point MediaPipe hand tracking, custom in-browser ML training, evaluation metrics, text-to-speech, and Gemini vision analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
